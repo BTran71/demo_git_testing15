@@ -1,0 +1,51 @@
+[2026-05-10 17:09:08] [INFO ] Register01_Verify_Valid_Register - Starting before suite - initialize extent report
+[2026-05-10 17:09:08] [INFO ] TestListener - onStart
+[2026-05-10 17:09:08] [INFO ] Register01_Verify_Valid_Register - Starting before class - initialize webdriver
+[2026-05-10 17:09:09] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test in extent reporttest_valid_register
+[2026-05-10 17:09:09] [INFO ] TestListener - onTestStart
+[2026-05-10 17:09:09] [INFO ] Register01_Verify_Valid_Register - Bước 1: Truy cập mở trình duyệt truy cập vào trang Demo1
+[2026-05-10 17:09:13] [INFO ] Register01_Verify_Valid_Register - Bước 2: click vào link đăng ký trên thanh điều hướng
+[2026-05-10 17:09:13] [INFO ] TopBarNavigation - Click on element with locator: By.linkText: Đăng Ký and timeout: 10 seconds
+[2026-05-10 17:09:13] [INFO ] TopBarNavigation - Waiting for element visible with locator: By.linkText: Đăng Ký and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Bước 3: Nhập thông tin hợp lệ vào form đăng ký
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Buớc 4: nhập thông tin hợp lệ vào ô tài khoản
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Inputting text: d4303bc8-e14c-4293-9964-6e923339ad0cinfor element with locator: By.id: taiKhoan and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Waiting for element visible with locator: By.id: taiKhoan and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Bước 5: Nhập thng tin hợp lệ cho ô mật khẩu
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Inputting text: 123456infor element with locator: By.id: matKhau and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Waiting for element visible with locator: By.id: matKhau and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Bước 6: nhập thông tin hợp lệ vào ô nhâ lại mật khẩu
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Inputting text: 123456infor element with locator: By.id: confirmPassWord and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Waiting for element visible with locator: By.id: confirmPassWord and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Bước 7: NHập thông tin hợp lệ vào ô fullname
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Inputting text: testinginfor element with locator: By.id: hoTen and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Waiting for element visible with locator: By.id: hoTen and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Bước 8: Nhập thông tin hợp lệ vào ô email
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Inputting text: d4303bc8-e14c-4293-9964-6e923339ad0c@example.cominfor element with locator: By.id: email and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Waiting for element visible with locator: By.id: email and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Bước 9: Nhấn nút đăng ký
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Click on element with locator: By.className: MuiButton-label and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] RegisterPage - Waiting for element visible with locator: By.className: MuiButton-label and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Bước 10: Kiểm tra message đăng ký thành công
+[2026-05-10 17:09:14] [INFO ] CommonDialog - Getting text from element with locator: By.id: swal2-title and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] CommonDialog - Waiting for element visible with locator: By.id: swal2-title and timeout: 10 seconds
+[2026-05-10 17:09:14] [INFO ] Register01_Verify_Valid_Register - Bước 11: Đợi thông báo đăng ký thành công đóng
+[2026-05-10 17:09:17] [INFO ] Register01_Verify_Valid_Register - Bước 12: Nhấn vào link đăng nhập
+[2026-05-10 17:09:17] [INFO ] TopBarNavigation - Click on element with locator: By.linkText: Đăng Nhập and timeout: 10 seconds
+[2026-05-10 17:09:17] [INFO ] TopBarNavigation - Waiting for element visible with locator: By.linkText: Đăng Nhập and timeout: 10 seconds
+[2026-05-10 17:09:17] [INFO ] Register01_Verify_Valid_Register - Bước 13: Nhập thông tin tài khoản
+[2026-05-10 17:09:17] [INFO ] LoginPage - Inputting text: d4303bc8-e14c-4293-9964-6e923339ad0cinfor element with locator: By.id: taiKhoan and timeout: 10 seconds
+[2026-05-10 17:09:17] [INFO ] LoginPage - Waiting for element visible with locator: By.id: taiKhoan and timeout: 10 seconds
+[2026-05-10 17:09:17] [INFO ] Register01_Verify_Valid_Register - Bước 14: Nhập thông tin mật khẩu
+[2026-05-10 17:09:17] [INFO ] LoginPage - Inputting text: 123456infor element with locator: By.id: matKhau and timeout: 10 seconds
+[2026-05-10 17:09:17] [INFO ] LoginPage - Waiting for element visible with locator: By.id: matKhau and timeout: 10 seconds
+[2026-05-10 17:09:17] [INFO ] Register01_Verify_Valid_Register - Bước 15: Nhấn nút đăng nhập
+[2026-05-10 17:09:17] [INFO ] LoginPage - Click on element with locator: By.xpath: //button[.='Đăng nhập'] and timeout: 10 seconds
+[2026-05-10 17:09:17] [INFO ] LoginPage - Waiting for element visible with locator: By.xpath: //button[.='Đăng nhập'] and timeout: 10 seconds
+[2026-05-10 17:09:17] [INFO ] Register01_Verify_Valid_Register - Bước 16: Kiểm tra message đăng nhập thành công và chuyển sang trang đăng nhập
+[2026-05-10 17:09:18] [INFO ] TestListener - onTestSuccess: test_valid_register - PASSED
+[2026-05-10 17:09:18] [INFO ] Register01_Verify_Valid_Register - Starting after method - check test result and capture screenshot if fail test_valid_register
+[2026-05-10 17:09:18] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit driver
+[2026-05-10 17:09:18] [INFO ] TestListener - onFinish
+[2026-05-10 17:09:18] [INFO ] Register01_Verify_Valid_Register - Starting after suite - flush extent report
+[2026-05-10 17:09:19] [INFO ] Register01_Verify_Valid_Register - -------------------------Suite Finish--------------------------

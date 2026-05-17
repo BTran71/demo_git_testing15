@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-09T17:04:43 ICT" name="Gradle suite" finished-at="2026-05-09T17:04:56 ICT" duration-ms="13193">
+    <groups>
+    </groups>
+    <test started-at="2026-05-09T17:04:43 ICT" name="Gradle test" finished-at="2026-05-09T17:04:56 ICT" duration-ms="13193">
+      <class name="testcases.Register01_Verify_Valid_Register">
+        <test-method is-config="true" signature="BeforeClass()[pri:0, instance:testcases.Register01_Verify_Valid_Register@29f7cefd]" started-at="2026-05-09T17:04:43 ICT" name="BeforeClass" finished-at="2026-05-09T17:04:46 ICT" duration-ms="3413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeClass -->
+        <test-method signature="test_valid_register()[pri:0, instance:testcases.Register01_Verify_Valid_Register@29f7cefd]" started-at="2026-05-09T17:04:46 ICT" name="test_valid_register" finished-at="2026-05-09T17:04:56 ICT" duration-ms="9505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_valid_register -->
+        <test-method is-config="true" signature="AfterClass()[pri:0, instance:testcases.Register01_Verify_Valid_Register@29f7cefd]" started-at="2026-05-09T17:04:56 ICT" name="AfterClass" finished-at="2026-05-09T17:04:56 ICT" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterClass -->
+      </class> <!-- testcases.Register01_Verify_Valid_Register -->
+    </test> <!-- Gradle test -->
+  </suite> <!-- Gradle suite -->
+</testng-results>

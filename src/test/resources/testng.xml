@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--suite: tổng hợp lại toàn tonaf bộ testcase có trong yêu cầu test-->
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="Listeners.TestListener"></listener>
+    </listeners>
+    
+<!--    test: nơi chứa testcase, verbose: đánh giá mức độ ghi log của test (1->10), preserve-order: true:test chạy có tuan tu-->
+    <test verbose="2" preserve-order="true"
+          name="D:/TestProject/class15-selenium-framwork/src/test/java/testcases/register/Register01_Verify_Valid_Register.java">
+        <classes>
+<!--            class: nơi chứa các testcase, method: các testcase cụ thể-->
+            <class name="testcases.Register01_Verify_Valid_Register">
+                <methods>
+                    <include name="test_valid_register"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
