@@ -30,4 +30,8 @@ public class TopBarNavigation extends BasePage {
 //        lnkLogin.click();
         click(byLnkLogin);
     }
+
+    public void haveTest(){
+        System.out.println("This is just a testing for github repo");
+    }
 }
